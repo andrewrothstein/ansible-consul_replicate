@@ -1,3 +1,7 @@
 ---
-- name: andrewrothstein.unarchive-deps
-  version: v1.2.3
+# Installed from git at fixed commits rather than through Ansible Galaxy.
+# v1.1.3
+- name: andrewrothstein.hashi
+  src: https://github.com/andrewrothstein/ansible-hashi.git
+  scm: git
+  version: 09b42ea43f7ca9ba514351537063066d4c24ad59
