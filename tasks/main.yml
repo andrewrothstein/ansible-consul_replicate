@@ -6,3 +6,4 @@
     hashi_apps:
       - name: consul-replicate
         ver: '{{ consul_replicate_ver }}'
+        checksums: '{{ consul_replicate_checksums }}'

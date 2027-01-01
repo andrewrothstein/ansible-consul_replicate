@@ -2,3 +2,10 @@
 # defaults file for consul_replicate
 # 0.4.0 is the newest release with binaries: https://releases.hashicorp.com/consul-replicate/
 consul_replicate_ver: 0.4.0
+# signed by HashiCorp; printed by dl-checksum.sh in the andrewrothstein.hashi role
+consul_replicate_checksums:
+  # https://releases.hashicorp.com/consul-replicate/0.4.0/consul-replicate_0.4.0_SHA256SUMS
+  '0.4.0':
+    darwin_amd64: sha256:f2aeea7dafaff5d6daa6982aa4ef1ec9c836440843f82bd005499c7ade48479e
+    linux_amd64: sha256:96c6651291c2f8e75d98d04b9b4653d8a02324edaa25783744d9ea1d8d411c61
+    windows_amd64: sha256:d5ac0ce747d4c706398aa80e3922b85ef71840bc247ff3c33c941fe9c5263d9e
